@@ -6,19 +6,34 @@ The application provides a read-only RESTful api for accessing COVID data.  The 
 
 Returns the latest data entry
 
-Response:
+Example:
 ```json
 
 {
   "date": "2020-12-10",
+  "dateFriendly": "December 10th, 2020",
   "retrieved": "2020-12-12 12:42:05 PM",
   "students": {
-    "active": 36,
+    "cases": 36,
     "hospitalization": 0
   },
   "facultyStaff": {
-    "active": 6,
+    "cases": 6,
     "hospitalization": 0
   }
+}
+```
+
+### `GET /api/cases`
+
+Returns the number of active cases for a given date range.  Defaults to the latest record.  Ranges may be selected with `from` and `to` parameters, which are inclusive and accept dates in `yyyymmdd` format.  Sort by using `sort` by either `ascending` or `descending`.
+
+Example:
+```json
+{
+  "date": "2020-12-10",
+  "dateFriendly": "December 10th, 2020",
+  "students": 36,
+  "facultyStaff": 6
 }
 ```
