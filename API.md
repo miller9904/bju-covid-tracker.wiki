@@ -74,3 +74,25 @@ Example:
   }
 }
 ```
+
+### `GET /api/v1/entries/:date`
+
+Returns a complete entry for a particular date.  Date should be formatted as `yyyymmdd`.  For example, `GET /api/v1/entries/20201210`.
+
+Example:
+```json
+
+{
+  "date": "2020-12-10",
+  "dateFriendly": "December 10th, 2020",
+  "retrieved": "2020-12-12 12:42:05 PM",
+  "students": {
+    "cases": 36,
+    "hospitalization": 0
+  },
+  "facultyStaff": {
+    "cases": 6,
+    "hospitalization": 0
+  }
+}
+```
