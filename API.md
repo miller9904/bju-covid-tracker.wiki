@@ -33,6 +33,7 @@ Example:
 {
   "date": "2020-12-10",
   "dateFriendly": "December 10th, 2020",
+  "retrieved": "2020-12-12 12:42:05 PM",
   "students": 36,
   "facultyStaff": 6
 }
