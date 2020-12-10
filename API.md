@@ -1,8 +1,8 @@
 The application provides a read-only RESTful api for accessing COVID data.  The structure of the api is described below
 
-## `/api`
+## `/api/v1`
 
-### `GET /api`, `GET /api/latest`
+### `GET /api/v1`, `GET /api/v1/latest`
 
 Returns the latest data entry
 
@@ -24,7 +24,7 @@ Example:
 }
 ```
 
-### `GET /api/cases`
+### `GET /api/v1/cases`
 
 Returns the number of active cases for a given date range.  Defaults to the latest record.  Ranges may be selected with `from` and `to` parameters, which are inclusive and accept dates in `yyyymmdd` format.  Sort by using `sort` by either `ascending` or `descending`.
 
